@@ -1,6 +1,7 @@
 # Campus Placement Tracker
 
-A MERN capstone for campus placement drives. Students start with Academic profile, explore eligible drives, and track applications. Saved drives stay in the current browser, and My applications shows the current stage and latest update. Coordinators manage drives and update applicant stages. All accounts, drives, and applications are stored in MongoDB.
+A MERN capstone for campus placement drives. Students start with Academic profile, ex
+plore eligible drives, and track applications. Saved drives stay in the current browser, and My applications shows the current stage and latest update. Coordinators manage drives and update applicant stages. All accounts, drives, and applications are stored in MongoDB.
 
 [Download the source ZIP](campus-placement-tracker-source.zip) and extract it before running the setup commands.
 
